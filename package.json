@@ -1,0 +1,16 @@
+{
+  "name": "posdesk",
+  "version": "1.0.0",
+  "description": "POS interface for pharmaerp",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "postinstall": "cd pos && yarn install",
+    "dev": "cd pos && yarn dev",
+    "build": "cd pos && yarn build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
